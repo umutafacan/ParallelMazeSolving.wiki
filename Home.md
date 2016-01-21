@@ -1,3 +1,3 @@
 Welcome to the ParallelMazeSolving wiki!
 
-[Report](ParallelMazeSolving/umutafacan.pdf)
+[Report](https://github.com/umutafacan/ParallelMazeSolving/umutafacan.pdf)
